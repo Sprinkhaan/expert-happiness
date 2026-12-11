@@ -1,63 +1,303 @@
-<!DOCTYPE html>
-<html lang="nl" class="scroll-smooth">
+<!doctype html>
+<html lang="nl">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <base href="../" />
-  <title>Energo | Projecten</title>
-
-  <link rel="stylesheet" href="./style.css" />
-  <script src="https://cdn.tailwindcss.com"></script>
-  <script src="https://unpkg.com/feather-icons"></script>
-
-  <script>
-    tailwind.config = {
-      theme: {
-        extend: {
-          colors: { energo: "#0066FF", dark: "#0D0D0D", light: "#F8FAFC" },
-          fontFamily: { sans: ["Manrope", "sans-serif"] }
-        }
-      }
-    }
-  </script>
-
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <base href="../">
+  <title data-en-text="title.projects">Energo | Projecten</title>
+  <meta name="description" content="Bekijk uitgevoerde installaties van Energo: verdeelinrichtingen, zonnepanelen, laadpunten en batterijen." data-en-content="description.projects">
+  <meta name="theme-color" content="#111a17">
+  <link rel="icon" href="assets/revamp/energo-icon.png" type="image/png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=DM+Sans:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="style.css">
+  <script src="i18n.js" defer></script>
+  <script src="script.js" defer></script>
 </head>
+<body class="page-projects">
 
-<body class="bg-light text-dark font-sans antialiased overflow-x-hidden">
-  <custom-topbar></custom-topbar>
-  <custom-navbar></custom-navbar>
+<a class="skip" href="projects/index.html#main"><span data-en-text="skip">
+    Naar inhoud
+  </span></a>
+<header class="site-header">
+  <div class="topline">
+    <a class="brand" href="index.html"><img src="assets/revamp/energo-logo.webp" alt="Energo" width="608" height="177"></a>
+    <nav class="navigation" aria-label="Hoofdnavigatie" data-en-aria-label="nav.main">
+      <a href="solutions/index.html"><span data-en-text="nav.solutions">
+    Oplossingen
+  </span></a><a href="projects/index.html" aria-current="page"><span data-en-text="nav.projects">
+    Projecten
+  </span></a><a href="contact/index.html"><span data-en-text="nav.contact">
+    Contact
+  </span></a>
+    </nav>
+    <div class="topline-actions">
+      <div class="languages" role="group" aria-label="Taal" data-en-aria-label="nav.language" hidden>
+        <button type="button" lang="nl" data-language="nl" aria-pressed="true" aria-label="Nederlands">NL</button>
+        <button type="button" lang="en" data-language="en" aria-pressed="false" aria-label="English">EN</button>
+      </div>
+      <a class="button button--ink" href="contact/index.html"><span data-en-text="nav.quote">
+    Offerte aanvragen
+  </span><span class="arrow" aria-hidden="true">↗</span></a>
+    </div>
+  </div>
+</header>
 
-  <projects-section hide-all-cta></projects-section>
+<main id="main">
 
-  <contact-section></contact-section>
+  <section class="page-intro">
+    <div class="wrap intro-inner">
+      <div>
+        <p data-en-text="projects.kicker" class="eyebrow">
+    Projecten
+  </p>
+        <h1 data-en-text="projects.title" class="display">
+    Het werk van dichtbij.
+  </h1>
+      </div>
+      <p data-en-text="projects.intro" class="intro-summary">
+    Van op het dak tot in de verdeelkast. Bekijk installaties en details uit het werk van Energo.
+  </p>
+    </div>
+  </section>
+  <nav class="index-nav" aria-label="Projectcategorieën" data-en-aria-label="nav.categories"><div class="wrap index-inner"><a href="projects/index.html#verdeelinrichting"><span data-en-text="gallery.verdeelinrichting">
+    Verdeelinrichting
+  </span><span class="arrow" aria-hidden="true">↓</span></a><a href="projects/index.html#zonnepanelen"><span data-en-text="gallery.zonnepanelen">
+    Zonnepanelen
+  </span><span class="arrow" aria-hidden="true">↓</span></a><a href="projects/index.html#laadpunten"><span data-en-text="gallery.laadpunten">
+    Laadpunten
+  </span><span class="arrow" aria-hidden="true">↓</span></a><a href="projects/index.html#batterijen"><span data-en-text="gallery.batterijen">
+    Batterijopslag
+  </span><span class="arrow" aria-hidden="true">↓</span></a></div></nav>
+  <div class="project-list wrap">
+  <section class="gallery-group" id="verdeelinrichting">
+    <div class="gallery-heading"><h2 data-en-text="gallery.verdeelinrichting">
+    Verdeelinrichting
+  </h2></div>
+    <div class="gallery-grid">
+      <a class="gallery-tile" href="assets/images/project-1/cover.jpeg" data-photo>
+        <img src="assets/revamp/project-1-cover-thumb.webp" alt="Verdeelkasten op locatie" data-en-alt="alt.project-1-cover-thumb" loading="lazy" decoding="async">
+        <span class="tile-caption"><span data-en-text="caption.project-1-cover-thumb">
+    Verdeelkasten op locatie
+  </span><span class="arrow" aria-hidden="true">＋</span></span>
+      </a>
+      <a class="gallery-tile" href="assets/images/project-1/1.jpeg" data-photo>
+        <img src="assets/revamp/project-1-1-thumb.webp" alt="Aangesloten verdeelkast van dichtbij" data-en-alt="alt.project-1-1-thumb" loading="lazy" decoding="async">
+        <span class="tile-caption"><span data-en-text="caption.project-1-1-thumb">
+    Aangesloten verdeelkast van dichtbij
+  </span><span class="arrow" aria-hidden="true">＋</span></span>
+      </a>
+      <a class="gallery-tile" href="assets/images/project-1/2.jpeg" data-photo>
+        <img src="assets/revamp/project-1-2-thumb.webp" alt="Verdeelkast en kabelbuizen" data-en-alt="alt.project-1-2-thumb" loading="lazy" decoding="async">
+        <span class="tile-caption"><span data-en-text="caption.project-1-2-thumb">
+    Verdeelkast en kabelbuizen
+  </span><span class="arrow" aria-hidden="true">＋</span></span>
+      </a>
+      <a class="gallery-tile" href="assets/images/project-1/3.jpeg" data-photo>
+        <img src="assets/revamp/project-1-3-thumb.webp" alt="Buitenkasten op betonnen sokkel" data-en-alt="alt.project-1-3-thumb" loading="lazy" decoding="async">
+        <span class="tile-caption"><span data-en-text="caption.project-1-3-thumb">
+    Buitenkasten op betonnen sokkel
+  </span><span class="arrow" aria-hidden="true">＋</span></span>
+      </a>
+      <a class="gallery-tile" href="assets/images/project-1/4.jpeg" data-photo>
+        <img src="assets/revamp/project-1-4-thumb.webp" alt="Fundering en kabeldoorvoeren" data-en-alt="alt.project-1-4-thumb" loading="lazy" decoding="async">
+        <span class="tile-caption"><span data-en-text="caption.project-1-4-thumb">
+    Fundering en kabeldoorvoeren
+  </span><span class="arrow" aria-hidden="true">＋</span></span>
+      </a>
+      <a class="gallery-tile" href="assets/images/overig/7.jpeg" data-photo>
+        <img src="assets/revamp/overig-7-thumb.webp" alt="Rails en beveiligingen in een verdeelkast" data-en-alt="alt.overig-7-thumb" loading="lazy" decoding="async">
+        <span class="tile-caption"><span data-en-text="caption.overig-7-thumb">
+    Rails en beveiligingen in een verdeelkast
+  </span><span class="arrow" aria-hidden="true">＋</span></span>
+      </a>
+    </div>
+  </section>
+  <section class="gallery-group" id="zonnepanelen">
+    <div class="gallery-heading"><h2 data-en-text="gallery.zonnepanelen">
+    Zonnepanelen
+  </h2></div>
+    <div class="gallery-grid">
+      <a class="gallery-tile" href="assets/images/overig/16.jpeg" data-photo>
+        <img src="assets/revamp/overig-16-thumb.webp" alt="Installateurs monteren zonnepanelen" data-en-alt="alt.overig-16-thumb" loading="lazy" decoding="async">
+        <span class="tile-caption"><span data-en-text="caption.overig-16-thumb">
+    Installateurs monteren zonnepanelen
+  </span><span class="arrow" aria-hidden="true">＋</span></span>
+      </a>
+      <a class="gallery-tile" href="assets/images/overig/15.jpeg" data-photo>
+        <img src="assets/revamp/overig-15-thumb.webp" alt="Zonnepanelen op een rood pannendak" data-en-alt="alt.overig-15-thumb" loading="lazy" decoding="async">
+        <span class="tile-caption"><span data-en-text="caption.overig-15-thumb">
+    Zonnepanelen op een rood pannendak
+  </span><span class="arrow" aria-hidden="true">＋</span></span>
+      </a>
+      <a class="gallery-tile" href="assets/images/overig/20.jpeg" data-photo>
+        <img src="assets/revamp/overig-20-thumb.webp" alt="Zonnepanelen op een plat dak" data-en-alt="alt.overig-20-thumb" loading="lazy" decoding="async">
+        <span class="tile-caption"><span data-en-text="caption.overig-20-thumb">
+    Zonnepanelen op een plat dak
+  </span><span class="arrow" aria-hidden="true">＋</span></span>
+      </a>
+      <a class="gallery-tile" href="assets/images/overig/10.jpeg" data-photo>
+        <img src="assets/revamp/overig-10-thumb.webp" alt="Zonnepanelen langs de dakrand" data-en-alt="alt.overig-10-thumb" loading="lazy" decoding="async">
+        <span class="tile-caption"><span data-en-text="caption.overig-10-thumb">
+    Zonnepanelen langs de dakrand
+  </span><span class="arrow" aria-hidden="true">＋</span></span>
+      </a>
+      <a class="gallery-tile" href="assets/images/overig/1.jpeg" data-photo>
+        <img src="assets/revamp/overig-1-thumb.webp" alt="Zonnepanelen op een hellend dak" data-en-alt="alt.overig-1-thumb" loading="lazy" decoding="async">
+        <span class="tile-caption"><span data-en-text="caption.overig-1-thumb">
+    Zonnepanelen op een hellend dak
+  </span><span class="arrow" aria-hidden="true">＋</span></span>
+      </a>
+      <a class="gallery-tile" href="assets/images/overig/2.jpeg" data-photo>
+        <img src="assets/revamp/overig-2-thumb.webp" alt="Zonnepanelen boven een dakgoot" data-en-alt="alt.overig-2-thumb" loading="lazy" decoding="async">
+        <span class="tile-caption"><span data-en-text="caption.overig-2-thumb">
+    Zonnepanelen boven een dakgoot
+  </span><span class="arrow" aria-hidden="true">＋</span></span>
+      </a>
+      <a class="gallery-tile" href="assets/images/overig/3.jpeg" data-photo>
+        <img src="assets/revamp/overig-3-thumb.webp" alt="Rij zonnepanelen op platte dakbedekking" data-en-alt="alt.overig-3-thumb" loading="lazy" decoding="async">
+        <span class="tile-caption"><span data-en-text="caption.overig-3-thumb">
+    Rij zonnepanelen op platte dakbedekking
+  </span><span class="arrow" aria-hidden="true">＋</span></span>
+      </a>
+    </div>
+  </section>
+  <section class="gallery-group" id="laadpunten">
+    <div class="gallery-heading"><h2 data-en-text="gallery.laadpunten">
+    Laadpunten
+  </h2></div>
+    <div class="gallery-grid">
+      <a class="gallery-tile" href="assets/images/overig/12.jpeg" data-photo>
+        <img src="assets/revamp/overig-12-thumb.webp" alt="Laadpunt met groene lichtring" data-en-alt="alt.overig-12-thumb" loading="lazy" decoding="async">
+        <span class="tile-caption"><span data-en-text="caption.overig-12-thumb">
+    Laadpunt met groene lichtring
+  </span><span class="arrow" aria-hidden="true">＋</span></span>
+      </a>
+      <a class="gallery-tile" href="assets/images/overig/19.jpeg" data-photo>
+        <img src="assets/revamp/overig-19-thumb.webp" alt="Vrijstaande laadpaal in een voortuin" data-en-alt="alt.overig-19-thumb" loading="lazy" decoding="async">
+        <span class="tile-caption"><span data-en-text="caption.overig-19-thumb">
+    Vrijstaande laadpaal in een voortuin
+  </span><span class="arrow" aria-hidden="true">＋</span></span>
+      </a>
+      <a class="gallery-tile" href="assets/images/overig/11.jpeg" data-photo>
+        <img src="assets/revamp/overig-11-thumb.webp" alt="Laadpunt aan een houten wand" data-en-alt="alt.overig-11-thumb" loading="lazy" decoding="async">
+        <span class="tile-caption"><span data-en-text="caption.overig-11-thumb">
+    Laadpunt aan een houten wand
+  </span><span class="arrow" aria-hidden="true">＋</span></span>
+      </a>
+      <a class="gallery-tile" href="assets/images/overig/17.jpeg" data-photo>
+        <img src="assets/revamp/overig-17-thumb.webp" alt="Wandlaadpunt met display" data-en-alt="alt.overig-17-thumb" loading="lazy" decoding="async">
+        <span class="tile-caption"><span data-en-text="caption.overig-17-thumb">
+    Wandlaadpunt met display
+  </span><span class="arrow" aria-hidden="true">＋</span></span>
+      </a>
+    </div>
+  </section>
+  <section class="gallery-group" id="batterijen">
+    <div class="gallery-heading"><h2 data-en-text="gallery.batterijen">
+    Batterijopslag
+  </h2></div>
+    <div class="gallery-grid">
+      <a class="gallery-tile" href="assets/images/overig/18.jpeg" data-photo>
+        <img src="assets/revamp/overig-18-thumb.webp" alt="Batterijmodules en omvormer onder de trap" data-en-alt="alt.overig-18-thumb" loading="lazy" decoding="async">
+        <span class="tile-caption"><span data-en-text="caption.overig-18-thumb">
+    Batterijmodules en omvormer onder de trap
+  </span><span class="arrow" aria-hidden="true">＋</span></span>
+      </a>
+      <a class="gallery-tile" href="assets/images/overig/13.jpeg" data-photo>
+        <img src="assets/revamp/overig-13-thumb.webp" alt="Batterij en omvormer aan een bakstenen wand" data-en-alt="alt.overig-13-thumb" loading="lazy" decoding="async">
+        <span class="tile-caption"><span data-en-text="caption.overig-13-thumb">
+    Batterij en omvormer aan een bakstenen wand
+  </span><span class="arrow" aria-hidden="true">＋</span></span>
+      </a>
+      <a class="gallery-tile" href="assets/images/overig/4.jpeg" data-photo>
+        <img src="assets/revamp/overig-4-thumb.webp" alt="Batterij in een smalle technische ruimte" data-en-alt="alt.overig-4-thumb" loading="lazy" decoding="async">
+        <span class="tile-caption"><span data-en-text="caption.overig-4-thumb">
+    Batterij in een smalle technische ruimte
+  </span><span class="arrow" aria-hidden="true">＋</span></span>
+      </a>
+      <a class="gallery-tile" href="assets/images/overig/14.jpeg" data-photo>
+        <img src="assets/revamp/overig-14-thumb.webp" alt="Batterij in een houten bijgebouw" data-en-alt="alt.overig-14-thumb" loading="lazy" decoding="async">
+        <span class="tile-caption"><span data-en-text="caption.overig-14-thumb">
+    Batterij in een houten bijgebouw
+  </span><span class="arrow" aria-hidden="true">＋</span></span>
+      </a>
+      <a class="gallery-tile" href="assets/images/overig/9.jpeg" data-photo>
+        <img src="assets/revamp/overig-9-thumb.webp" alt="Donkere batterij aan een gemetselde wand" data-en-alt="alt.overig-9-thumb" loading="lazy" decoding="async">
+        <span class="tile-caption"><span data-en-text="caption.overig-9-thumb">
+    Donkere batterij aan een gemetselde wand
+  </span><span class="arrow" aria-hidden="true">＋</span></span>
+      </a>
+      <a class="gallery-tile" href="assets/images/overig/8.jpeg" data-photo>
+        <img src="assets/revamp/overig-8-thumb.webp" alt="Batterij naast een houten afscheiding" data-en-alt="alt.overig-8-thumb" loading="lazy" decoding="async">
+        <span class="tile-caption"><span data-en-text="caption.overig-8-thumb">
+    Batterij naast een houten afscheiding
+  </span><span class="arrow" aria-hidden="true">＋</span></span>
+      </a>
+      <a class="gallery-tile" href="assets/images/overig/5.jpeg" data-photo>
+        <img src="assets/revamp/overig-5-thumb.webp" alt="Omvormer boven een witte batterij" data-en-alt="alt.overig-5-thumb" loading="lazy" decoding="async">
+        <span class="tile-caption"><span data-en-text="caption.overig-5-thumb">
+    Omvormer boven een witte batterij
+  </span><span class="arrow" aria-hidden="true">＋</span></span>
+      </a>
+      <a class="gallery-tile" href="assets/images/overig/6.jpeg" data-photo>
+        <img src="assets/revamp/overig-6-thumb.webp" alt="Batterij en omvormer in een technische ruimte" data-en-alt="alt.overig-6-thumb" loading="lazy" decoding="async">
+        <span class="tile-caption"><span data-en-text="caption.overig-6-thumb">
+    Batterij en omvormer in een technische ruimte
+  </span><span class="arrow" aria-hidden="true">＋</span></span>
+      </a>
+      <a class="gallery-tile" href="assets/images/overig/21.jpeg" data-photo>
+        <img src="assets/revamp/overig-21-thumb.webp" alt="Batterij onder kabelgoten" data-en-alt="alt.overig-21-thumb" loading="lazy" decoding="async">
+        <span class="tile-caption"><span data-en-text="caption.overig-21-thumb">
+    Batterij onder kabelgoten
+  </span><span class="arrow" aria-hidden="true">＋</span></span>
+      </a>
+    </div>
+  </section></div>
+</main>
+<dialog class="lightbox" aria-label="Projectfoto" data-en-aria-label="gallery.dialog">
+  <div class="lightbox-shell">
+    <div class="lightbox-top">
+      <span class="lightbox-count" aria-live="polite"></span>
+      <form method="dialog"><button class="lightbox-close" aria-label="Sluiten" data-en-aria-label="gallery.close" autofocus>×</button></form>
+    </div>
+    <div class="lightbox-stage"><img alt=""></div>
+    <div class="lightbox-bottom">
+      <button type="button" data-step="-1" aria-label="Vorige foto" data-en-aria-label="gallery.prev">←</button>
+      <p class="lightbox-caption"></p>
+      <button type="button" data-step="1" aria-label="Volgende foto" data-en-aria-label="gallery.next">→</button>
+    </div>
+  </div>
+</dialog>
 
-  <custom-footer></custom-footer>
-  <project-gallery></project-gallery>
+<footer class="site-footer">
 
-  <!-- i18n -->
-  <script src="./i18n.js"></script>
-
-  <!-- components -->
-  <script src="./components/topbar.js"></script>
-  <script src="./components/navbar.js"></script>
-  <script src="./components/footer.js"></script>
-  <script src="./components/project-gallery.js"></script>
-
-  <!-- sections -->
-  <script src="./sections/projects.js"></script>
-  <script src="./sections/contact.js"></script>
-
-  <script src="./script.js"></script>
-
-  <script>
-    (async () => {
-      const saved = localStorage.getItem("lang");
-      await window.i18n.load(saved || "nl");
-      feather.replace();
-    })();
-  </script>
+  <div class="closing wrap">
+    <div>
+      <h2 data-en-text="closing.title" class="display">
+    Een project in gedachten?
+  </h2>
+      <p data-en-text="closing.body">
+    Vertel ons wat u wilt realiseren.
+  </p>
+    </div>
+    <a class="button button--ink" href="contact/index.html"><span data-en-text="closing.cta">
+    Bespreek uw project
+  </span><span class="arrow" aria-hidden="true">↗</span></a>
+  </div>
+  <div class="footer-base">
+    <div class="footer-inner wrap">
+      <a class="brand footer-brand" href="index.html"><img src="assets/revamp/energo-logo.webp" alt="Energo" width="608" height="177"></a>
+      <p><span data-en-text="foot.area">
+    Energietechniek in heel Nederland
+  </span></p>
+      <div class="footer-contacts">
+        <a href="tel:+31612345678">06 1234 5678</a>
+        <a href="mailto:info@energo.nl">info@energo.nl</a>
+      </div>
+    </div>
+  </div>
+</footer>
 </body>
 </html>

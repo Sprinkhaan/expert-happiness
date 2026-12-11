@@ -1,445 +1,212 @@
-<!DOCTYPE html>
-<html lang="nl" class="scroll-smooth">
+<!doctype html>
+<html lang="nl">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <base href="../" />
-
-  <title data-i18n="solutions.meta.title">Energo | Oplossingen</title>
-
-  <link rel="stylesheet" href="./style.css" />
-  <script src="https://unpkg.com/feather-icons"></script>
-
-  <!-- Tailwind CDN (oké voor nu) -->
-  <script src="https://cdn.tailwindcss.com"></script>
-  <script>
-    tailwind.config = {
-      theme: {
-        extend: {
-          colors: { energo: "#0066FF", dark: "#0D0D0D", light: "#F8FAFC" },
-          fontFamily: { sans: ["Manrope", "sans-serif"] }
-        }
-      }
-    };
-  </script>
-
-  <style>
-    .sol-point::before {
-      content: "";
-      width: 20px;
-      height: 20px;
-      margin-top: 2px;
-      flex: 0 0 20px;
-      background: currentColor;
-      -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='black' d='M20 6L9 17l-5-5'/%3E%3C/svg%3E") center / contain no-repeat;
-              mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='black' d='M20 6L9 17l-5-5'/%3E%3C/svg%3E") center / contain no-repeat;
-    }
-  </style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <base href="../">
+  <title data-en-text="title.solutions">Energo | Oplossingen</title>
+  <meta name="description" content="Ontdek laadinfrastructuur, batterijopslag, zonnepanelen, engineering en technische schouwen van Energo." data-en-content="description.solutions">
+  <meta name="theme-color" content="#111a17">
+  <link rel="icon" href="assets/revamp/energo-icon.png" type="image/png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=DM+Sans:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="style.css">
+  <script src="i18n.js" defer></script>
+  <script src="script.js" defer></script>
 </head>
+<body class="page-solutions">
 
-<body class="bg-white text-dark font-sans antialiased overflow-x-hidden">
-
-  <custom-topbar></custom-topbar>
-  <custom-navbar></custom-navbar>
-
-  <!-- PAGE HEADER -->
-  <header class="pt-28 md:pt-32 pb-12 md:pb-16 bg-light border-b border-dark/5">
-    <div class="container mx-auto px-6">
-      <div class="max-w-3xl">
-        <p class="text-sm font-semibold tracking-widest text-energo uppercase mb-4"
-           data-i18n="solutions.header.kicker"></p>
-
-        <h1 class="text-4xl md:text-5xl font-bold mb-5 leading-tight"
-            data-i18n="solutions.header.title"></h1>
-
-        <p class="text-lg text-dark/70 leading-relaxed"
-           data-i18n="solutions.header.subtitle"></p>
+<a class="skip" href="solutions/index.html#main"><span data-en-text="skip">
+    Naar inhoud
+  </span></a>
+<header class="site-header">
+  <div class="topline">
+    <a class="brand" href="index.html"><img src="assets/revamp/energo-logo.webp" alt="Energo" width="608" height="177"></a>
+    <nav class="navigation" aria-label="Hoofdnavigatie" data-en-aria-label="nav.main">
+      <a href="solutions/index.html" aria-current="page"><span data-en-text="nav.solutions">
+    Oplossingen
+  </span></a><a href="projects/index.html"><span data-en-text="nav.projects">
+    Projecten
+  </span></a><a href="contact/index.html"><span data-en-text="nav.contact">
+    Contact
+  </span></a>
+    </nav>
+    <div class="topline-actions">
+      <div class="languages" role="group" aria-label="Taal" data-en-aria-label="nav.language" hidden>
+        <button type="button" lang="nl" data-language="nl" aria-pressed="true" aria-label="Nederlands">NL</button>
+        <button type="button" lang="en" data-language="en" aria-pressed="false" aria-label="English">EN</button>
       </div>
+      <a class="button button--ink" href="contact/index.html"><span data-en-text="nav.quote">
+    Offerte aanvragen
+  </span><span class="arrow" aria-hidden="true">↗</span></a>
     </div>
-  </header>
+  </div>
+</header>
 
-  <!-- INTRO -->
-  <section class="py-12 md:py-16 bg-light">
-    <div class="container mx-auto px-6 max-w-3xl text-center">
-      <p class="text-lg leading-relaxed text-dark/80"
-         data-i18n="solutions.intro"></p>
-    </div>
-  </section>
+<main id="main">
 
-  <!-- ========== SOLUTION 1 (EV) ========== -->
-  <section id="laadinfrastructuur" class="py-16 md:py-20 border-b border-dark/5 scroll-mt-28 md:scroll-mt-32">
-    <div class="container mx-auto px-6">
-      <div class="grid lg:grid-cols-2 gap-10 lg:gap-14 items-center">
-
-        <!-- TEXT -->
-        <div>
-          <div class="flex items-center gap-3 mb-5">
-            <span class="w-12 h-px bg-energo"></span>
-            <span class="text-sm font-medium text-dark/50 uppercase tracking-wider" data-i18n="solutions.items.ev.no"></span>
-          </div>
-
-          <h2 class="text-3xl md:text-4xl font-bold mb-5" data-i18n="solutions.items.ev.title"></h2>
-
-          <p class="text-dark/70 text-lg leading-relaxed mb-6"
-             data-i18n="solutions.items.ev.desc"></p>
-
-          <ul class="space-y-3 mb-8">
-            <li class="flex items-start gap-3 text-dark/80"><i data-feather="check" class="w-5 h-5 text-energo mt-0.5 flex-shrink-0"></i><span data-i18n="solutions.items.ev.points.0"></span></li>
-            <li class="flex items-start gap-3 text-dark/80"><i data-feather="check" class="w-5 h-5 text-energo mt-0.5 flex-shrink-0"></i><span data-i18n="solutions.items.ev.points.1"></span></li>
-            <li class="flex items-start gap-3 text-dark/80"><i data-feather="check" class="w-5 h-5 text-energo mt-0.5 flex-shrink-0"></i><span data-i18n="solutions.items.ev.points.2"></span></li>
-            <li class="flex items-start gap-3 text-dark/80"><i data-feather="check" class="w-5 h-5 text-energo mt-0.5 flex-shrink-0"></i><span data-i18n="solutions.items.ev.points.3"></span></li>
-          </ul>
-
-          <!-- EV: alleen contact -->
-          <div class="flex flex-wrap gap-4">
-            <a href="./contact.html"
-               class="inline-flex items-center gap-2 px-6 py-3 bg-energo hover:bg-energo/90 text-white font-semibold rounded-lg transition-all duration-300">
-              <span data-i18n="solutions.cta.contact"></span>
-              <i data-feather="arrow-right" class="w-4 h-4"></i>
-            </a>
-          </div>
-        </div>
-
-        <!-- MEDIA -->
-        <div>
-          <div class="relative">
-            <div class="absolute -inset-4 bg-energo/5 rounded-2xl"></div>
-
-            <div class="relative rounded-2xl overflow-hidden border border-dark/10 bg-dark/5">
-              <img src="./assets/images/overig/1.jpeg" alt=""
-                   class="w-full h-[320px] md:h-[380px] object-cover" loading="lazy" />
-
-              <div class="absolute bottom-4 left-4 right-4 bg-white/95 backdrop-blur-sm p-4 rounded-xl border border-dark/10">
-                <div class="flex items-center justify-between gap-4">
-                  <div>
-                    <p class="font-semibold" data-i18n="solutions.items.ev.badgeTitle"></p>
-                    <p class="text-sm text-dark/60" data-i18n="solutions.items.ev.badgeSub"></p>
-                  </div>
-                  <i data-feather="external-link" class="w-5 h-5 text-energo"></i>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-
+  <section class="page-intro">
+    <div class="wrap intro-inner">
+      <div>
+        <p data-en-text="solutions.kicker" class="eyebrow">
+    Oplossingen
+  </p>
+        <h1 data-en-text="solutions.title" class="display">
+    Van ontwerp tot aansluiting.
+  </h1>
       </div>
+      <p data-en-text="solutions.intro" class="intro-summary">
+    Zon, opslag en laden op elkaar afgestemd. Energo verzorgt ook het ontwerp en de schouw.
+  </p>
     </div>
   </section>
-
-  <!-- ========== SOLUTION 2 (BATTERY) ========== -->
-  <section id="batterijopslag" class="py-16 md:py-20 border-b border-dark/5 bg-light scroll-mt-28 md:scroll-mt-32">
-    <div class="container mx-auto px-6">
-      <div class="grid lg:grid-cols-2 gap-10 lg:gap-14 items-center">
-
-        <!-- MEDIA -->
-        <div class="order-1">
-          <div class="relative">
-            <div class="absolute -inset-4 bg-energo/5 rounded-2xl"></div>
-
-            <div class="relative rounded-2xl overflow-hidden border border-dark/10 bg-dark/5">
-              <img src="./assets/images/overig/2.jpeg" alt=""
-                   class="w-full h-[320px] md:h-[380px] object-cover" loading="lazy" />
-
-              <div class="absolute bottom-4 left-4 right-4 bg-white/95 backdrop-blur-sm p-4 rounded-xl border border-dark/10">
-                <div class="flex items-center justify-between gap-4">
-                  <div>
-                    <p class="font-semibold" data-i18n="solutions.items.battery.badgeTitle"></p>
-                    <p class="text-sm text-dark/60" data-i18n="solutions.items.battery.badgeSub"></p>
-                  </div>
-                  <i data-feather="battery-charging" class="w-5 h-5 text-energo"></i>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <!-- TEXT -->
-        <div class="order-2">
-          <div class="flex items-center gap-3 mb-5">
-            <span class="w-12 h-px bg-energo"></span>
-            <span class="text-sm font-medium text-dark/50 uppercase tracking-wider" data-i18n="solutions.items.battery.no"></span>
-          </div>
-
-          <h2 class="text-3xl md:text-4xl font-bold mb-5" data-i18n="solutions.items.battery.title"></h2>
-
-          <p class="text-dark/70 text-lg leading-relaxed mb-6"
-             data-i18n="solutions.items.battery.desc"></p>
-
-          <ul class="space-y-3">
-            <li class="flex items-start gap-3 text-dark/80"><i data-feather="check" class="w-5 h-5 text-energo mt-0.5 flex-shrink-0"></i><span data-i18n="solutions.items.battery.points.0"></span></li>
-            <li class="flex items-start gap-3 text-dark/80"><i data-feather="check" class="w-5 h-5 text-energo mt-0.5 flex-shrink-0"></i><span data-i18n="solutions.items.battery.points.1"></span></li>
-            <li class="flex items-start gap-3 text-dark/80"><i data-feather="check" class="w-5 h-5 text-energo mt-0.5 flex-shrink-0"></i><span data-i18n="solutions.items.battery.points.2"></span></li>
-            <li class="flex items-start gap-3 text-dark/80"><i data-feather="check" class="w-5 h-5 text-energo mt-0.5 flex-shrink-0"></i><span data-i18n="solutions.items.battery.points.3"></span></li>
-          </ul>
-
-          <!-- Battery: geen CTA’s -->
-        </div>
-
-      </div>
+  <nav class="index-nav" aria-label="Diensten" data-en-aria-label="nav.services"><div class="wrap index-inner"><a href="solutions/index.html#laadinfrastructuur"><span data-en-text="service.laadinfrastructuur.name">
+    Laadinfrastructuur
+  </span><span class="arrow" aria-hidden="true">↓</span></a><a href="solutions/index.html#batterijopslag"><span data-en-text="service.batterijopslag.name">
+    Batterijopslag
+  </span><span class="arrow" aria-hidden="true">↓</span></a><a href="solutions/index.html#zonne-energie"><span data-en-text="service.zonne-energie.name">
+    Zonnepanelen
+  </span><span class="arrow" aria-hidden="true">↓</span></a><a href="solutions/index.html#engineering"><span data-en-text="service.engineering.name">
+    Engineering
+  </span><span class="arrow" aria-hidden="true">↓</span></a><a href="solutions/index.html#schouwen"><span data-en-text="service.schouwen.name">
+    Technische schouw
+  </span><span class="arrow" aria-hidden="true">↓</span></a></div></nav>
+  <div class="solution-list wrap">
+  <section class="solution-row" id="laadinfrastructuur">
+    <div class="solution-visual"><img src="assets/revamp/overig-12.webp" alt="Wandlaadpunt met groene lichtring op een bakstenen gevel" data-en-alt="alt.overig-12" loading="lazy" decoding="async"></div>
+    <div class="solution-copy">
+      <h2 data-en-text="service.laadinfrastructuur.name">
+    Laadinfrastructuur
+  </h2>
+      <p data-en-text="service.laadinfrastructuur.detail">
+    Laad uw auto thuis of geef medewerkers en bezoekers een plek om te laden. We stemmen de installatie af op uw aansluiting en op het aantal voertuigen.
+  </p>
+      <ul class="tick-list"><li data-en-text="service.laadinfrastructuur.point0">
+    AC- en DC-laadpunten
+  </li><li data-en-text="service.laadinfrastructuur.point1">
+    Slimme vermogensverdeling
+  </li><li data-en-text="service.laadinfrastructuur.point2">
+    Van aansluiting tot beheer
+  </li></ul>
+      <a class="button button--line" href="contact/index.html"><span data-en-text="closing.cta">
+    Bespreek uw project
+  </span><span class="arrow" aria-hidden="true">↗</span></a>
     </div>
   </section>
-
-  <!-- ========== SOLUTION 3 (SOLAR) ========== -->
-  <section id="zonne-energie" class="py-16 md:py-20 border-b border-dark/5 scroll-mt-28 md:scroll-mt-32">
-    <div class="container mx-auto px-6">
-      <div class="grid lg:grid-cols-2 gap-10 lg:gap-14 items-center">
-
-        <!-- TEXT -->
-        <div>
-          <div class="flex items-center gap-3 mb-5">
-            <span class="w-12 h-px bg-energo"></span>
-            <span class="text-sm font-medium text-dark/50 uppercase tracking-wider" data-i18n="solutions.items.solar.no"></span>
-          </div>
-
-          <h2 class="text-3xl md:text-4xl font-bold mb-5" data-i18n="solutions.items.solar.title"></h2>
-
-          <p class="text-dark/70 text-lg leading-relaxed mb-6"
-             data-i18n="solutions.items.solar.desc"></p>
-
-          <ul class="space-y-3 mb-8">
-            <li class="flex items-start gap-3 text-dark/80"><i data-feather="check" class="w-5 h-5 text-energo mt-0.5 flex-shrink-0"></i><span data-i18n="solutions.items.solar.points.0"></span></li>
-            <li class="flex items-start gap-3 text-dark/80"><i data-feather="check" class="w-5 h-5 text-energo mt-0.5 flex-shrink-0"></i><span data-i18n="solutions.items.solar.points.1"></span></li>
-            <li class="flex items-start gap-3 text-dark/80"><i data-feather="check" class="w-5 h-5 text-energo mt-0.5 flex-shrink-0"></i><span data-i18n="solutions.items.solar.points.2"></span></li>
-            <li class="flex items-start gap-3 text-dark/80"><i data-feather="check" class="w-5 h-5 text-energo mt-0.5 flex-shrink-0"></i><span data-i18n="solutions.items.solar.points.3"></span></li>
-          </ul>
-
-          <!-- Solar: blauw=contact, outline=projecten -->
-          <div class="flex flex-wrap gap-4">
-            <a href="./contact.html"
-               class="inline-flex items-center gap-2 px-6 py-3 bg-energo hover:bg-energo/90 text-white font-semibold rounded-lg transition-all duration-300">
-              <span data-i18n="solutions.cta.scan"></span>
-              <i data-feather="arrow-right" class="w-4 h-4"></i>
-            </a>
-
-            <a href="./projects/index.html"
-               class="inline-flex items-center gap-2 px-6 py-3 border border-dark/20 hover:border-energo text-dark font-semibold rounded-lg transition-all duration-300">
-              <span data-i18n="solutions.cta.viewMore"></span>
-            </a>
-          </div>
-        </div>
-
-        <!-- MEDIA -->
-        <div>
-          <div class="relative">
-            <div class="absolute -inset-4 bg-energo/5 rounded-2xl"></div>
-
-            <div class="relative rounded-2xl overflow-hidden border border-dark/10 bg-dark/5">
-              <img src="./assets/images/overig/3.jpeg" alt=""
-                   class="w-full h-[320px] md:h-[380px] object-cover" loading="lazy" />
-
-              <div class="absolute bottom-4 left-4 right-4 bg-white/95 backdrop-blur-sm p-4 rounded-xl border border-dark/10">
-                <div class="flex items-center justify-between gap-4">
-                  <div>
-                    <p class="font-semibold" data-i18n="solutions.items.solar.badgeTitle"></p>
-                    <p class="text-sm text-dark/60" data-i18n="solutions.items.solar.badgeSub"></p>
-                  </div>
-                  <i data-feather="sun" class="w-5 h-5 text-energo"></i>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-
-      </div>
+  <section class="solution-row" id="batterijopslag">
+    <div class="solution-visual"><img src="assets/revamp/overig-18.webp" alt="Witte batterijmodules en omvormer onder een trap" data-en-alt="alt.overig-18" loading="lazy" decoding="async"></div>
+    <div class="solution-copy">
+      <h2 data-en-text="service.batterijopslag.name">
+    Batterijopslag
+  </h2>
+      <p data-en-text="service.batterijopslag.detail">
+    Gebruik meer van uw eigen zonnestroom of vang pieken in uw verbruik op. We kiezen een batterij die past bij uw verbruik, opwek en beschikbare vermogen.
+  </p>
+      <ul class="tick-list"><li data-en-text="service.batterijopslag.point0">
+    Thuisbatterijen en zakelijke opslag
+  </li><li data-en-text="service.batterijopslag.point1">
+    Peak shaving en eigen zonnestroom
+  </li><li data-en-text="service.batterijopslag.point2">
+    Koppeling met laadpunten en zonnepanelen
+  </li></ul>
+      <a class="button button--line" href="contact/index.html"><span data-en-text="closing.cta">
+    Bespreek uw project
+  </span><span class="arrow" aria-hidden="true">↗</span></a>
     </div>
   </section>
-
-  <!-- ========== SOLUTION 4 (ENGINEERING) ========== -->
-  <section id="engineering" class="py-16 md:py-20 border-b border-dark/5 bg-light scroll-mt-28 md:scroll-mt-32">
-    <div class="container mx-auto px-6">
-      <div class="grid lg:grid-cols-2 gap-10 lg:gap-14 items-center">
-
-        <!-- MEDIA -->
-        <div class="order-1">
-          <div class="relative">
-            <div class="absolute -inset-4 bg-energo/5 rounded-2xl"></div>
-            <div class="relative rounded-2xl overflow-hidden border border-dark/10 bg-dark/5">
-              <img src="./assets/images/overig/4.jpeg" alt=""
-                   class="w-full h-[320px] md:h-[380px] object-cover" loading="lazy" />
-
-              <div class="absolute bottom-4 left-4 right-4 bg-white/95 backdrop-blur-sm p-4 rounded-xl border border-dark/10">
-                <div class="flex items-center justify-between gap-4">
-                  <div>
-                    <p class="font-semibold" data-i18n="solutions.items.engineering.badgeTitle"></p>
-                    <p class="text-sm text-dark/60" data-i18n="solutions.items.engineering.badgeSub"></p>
-                  </div>
-                  <i data-feather="cpu" class="w-5 h-5 text-energo"></i>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <!-- TEXT -->
-        <div class="order-2">
-          <div class="flex items-center gap-3 mb-5">
-            <span class="w-12 h-px bg-energo"></span>
-            <span class="text-sm font-medium text-dark/50 uppercase tracking-wider" data-i18n="solutions.items.engineering.no"></span>
-          </div>
-
-          <h2 class="text-3xl md:text-4xl font-bold mb-5" data-i18n="solutions.items.engineering.title"></h2>
-
-          <p class="text-dark/70 text-lg leading-relaxed mb-6"
-             data-i18n="solutions.items.engineering.desc"></p>
-
-          <ul class="space-y-3">
-            <li class="flex items-start gap-3 text-dark/80"><i data-feather="check" class="w-5 h-5 text-energo mt-0.5 flex-shrink-0"></i><span data-i18n="solutions.items.engineering.points.0"></span></li>
-            <li class="flex items-start gap-3 text-dark/80"><i data-feather="check" class="w-5 h-5 text-energo mt-0.5 flex-shrink-0"></i><span data-i18n="solutions.items.engineering.points.1"></span></li>
-            <li class="flex items-start gap-3 text-dark/80"><i data-feather="check" class="w-5 h-5 text-energo mt-0.5 flex-shrink-0"></i><span data-i18n="solutions.items.engineering.points.2"></span></li>
-            <li class="flex items-start gap-3 text-dark/80"><i data-feather="check" class="w-5 h-5 text-energo mt-0.5 flex-shrink-0"></i><span data-i18n="solutions.items.engineering.points.3"></span></li>
-          </ul>
-
-          <!-- Engineering: geen CTA’s -->
-        </div>
-
-      </div>
+  <section class="solution-row" id="zonne-energie">
+    <div class="solution-visual"><img src="assets/revamp/overig-20.webp" alt="Zonnepanelen op een plat dak" data-en-alt="alt.overig-20" loading="lazy" decoding="async"></div>
+    <div class="solution-copy">
+      <h2 data-en-text="service.zonne-energie.name">
+    Zonnepanelen
+  </h2>
+      <p data-en-text="service.zonne-energie.detail">
+    Wek stroom op voor uw woning of bedrijf. We kijken naar uw dak en verbruik en denken mee over monitoring, opslag en laden met eigen stroom.
+  </p>
+      <ul class="tick-list"><li data-en-text="service.zonne-energie.point0">
+    Voor woningen en bedrijven
+  </li><li data-en-text="service.zonne-energie.point1">
+    Ontwerp, montage en aansluiting
+  </li><li data-en-text="service.zonne-energie.point2">
+    Monitoring van uw opbrengst
+  </li></ul>
+      <a class="button button--line" href="contact/index.html"><span data-en-text="closing.cta">
+    Bespreek uw project
+  </span><span class="arrow" aria-hidden="true">↗</span></a>
     </div>
   </section>
-
-  <!-- ========== SOLUTION 5 (SCHOUWEN) ========== -->
-  <section id="schouwen" class="py-16 md:py-20 border-b border-dark/5 scroll-mt-28 md:scroll-mt-32">
-    <div class="container mx-auto px-6">
-      <div class="grid lg:grid-cols-2 gap-10 lg:gap-14 items-center">
-
-        <div>
-          <div class="flex items-center gap-3 mb-5">
-            <span class="w-12 h-px bg-energo"></span>
-            <span class="text-sm font-medium text-dark/50 uppercase tracking-wider" data-i18n="solutions.items.surveys.no"></span>
-          </div>
-
-          <h2 class="text-3xl md:text-4xl font-bold mb-5" data-i18n="solutions.items.surveys.title"></h2>
-
-          <p class="text-dark/70 text-lg leading-relaxed mb-6"
-             data-i18n="solutions.items.surveys.desc"></p>
-
-          <ul class="space-y-3">
-            <li class="flex items-start gap-3 text-dark/80"><i data-feather="check" class="w-5 h-5 text-energo mt-0.5 flex-shrink-0"></i><span data-i18n="solutions.items.surveys.points.0"></span></li>
-            <li class="flex items-start gap-3 text-dark/80"><i data-feather="check" class="w-5 h-5 text-energo mt-0.5 flex-shrink-0"></i><span data-i18n="solutions.items.surveys.points.1"></span></li>
-            <li class="flex items-start gap-3 text-dark/80"><i data-feather="check" class="w-5 h-5 text-energo mt-0.5 flex-shrink-0"></i><span data-i18n="solutions.items.surveys.points.2"></span></li>
-            <li class="flex items-start gap-3 text-dark/80"><i data-feather="check" class="w-5 h-5 text-energo mt-0.5 flex-shrink-0"></i><span data-i18n="solutions.items.surveys.points.3"></span></li>
-          </ul>
-
-        </div>
-
-        <div>
-          <div class="relative">
-            <div class="absolute -inset-4 bg-energo/5 rounded-2xl"></div>
-            <div class="relative rounded-2xl overflow-hidden border border-dark/10 bg-dark/5">
-              <img src="./assets/images/overig/5.jpeg" alt=""
-                   class="w-full h-[320px] md:h-[380px] object-cover" loading="lazy" />
-
-              <div class="absolute bottom-4 left-4 right-4 bg-white/95 backdrop-blur-sm p-4 rounded-xl border border-dark/10">
-                <div class="flex items-center justify-between gap-4">
-                  <div>
-                    <p class="font-semibold" data-i18n="solutions.items.surveys.badgeTitle"></p>
-                    <p class="text-sm text-dark/60" data-i18n="solutions.items.surveys.badgeSub"></p>
-                  </div>
-                  <i data-feather="clipboard" class="w-5 h-5 text-energo"></i>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-
-      </div>
+  <section class="solution-row" id="engineering">
+    <div class="solution-visual"><img src="assets/revamp/project-1-2.webp" alt="Open verdeelkast met rode kabelbuizen tijdens de aanleg" data-en-alt="alt.project-1-2" loading="lazy" decoding="async"></div>
+    <div class="solution-copy">
+      <h2 data-en-text="service.engineering.name">
+    Engineering
+  </h2>
+      <p data-en-text="service.engineering.detail">
+    We brengen uw vermogensvraag en beschikbare netcapaciteit in kaart. Dat vormt de basis voor een technisch ontwerp waar de installateurs mee aan de slag kunnen.
+  </p>
+      <ul class="tick-list"><li data-en-text="service.engineering.point0">
+    Haalbaarheid en dimensionering
+  </li><li data-en-text="service.engineering.point1">
+    Netcongestie en vermogensbeheer
+  </li><li data-en-text="service.engineering.point2">
+    Detailontwerp en uitvoeringsbegeleiding
+  </li></ul>
+      <a class="button button--line" href="contact/index.html"><span data-en-text="closing.cta">
+    Bespreek uw project
+  </span><span class="arrow" aria-hidden="true">↗</span></a>
     </div>
   </section>
+  <section class="solution-row" id="schouwen">
+    <div class="solution-visual"><img src="assets/revamp/overig-7.webp" alt="Verdeelinrichting met rails en beveiligingen" data-en-alt="alt.overig-7" loading="lazy" decoding="async"></div>
+    <div class="solution-copy">
+      <h2 data-en-text="service.schouwen.name">
+    Technische schouw
+  </h2>
+      <p data-en-text="service.schouwen.detail">
+    Op locatie bekijken we uw aansluiting, installatie en kabelroutes. U krijgt een helder beeld van wat er nodig is om het werk veilig uit te voeren.
+  </p>
+      <ul class="tick-list"><li data-en-text="service.schouwen.point0">
+    Netaansluiting en meterkast
+  </li><li data-en-text="service.schouwen.point1">
+    Plaatsing, kabelroutes en veiligheid
+  </li><li data-en-text="service.schouwen.point2">
+    Advies voor werkvoorbereiding
+  </li></ul>
+      <a class="button button--line" href="contact/index.html"><span data-en-text="closing.cta">
+    Bespreek uw project
+  </span><span class="arrow" aria-hidden="true">↗</span></a>
+    </div>
+  </section></div>
+</main>
 
-  <!-- INTEGRATION -->
-  <section class="py-16 md:py-20 bg-white">
-    <div class="container mx-auto px-6">
-      <div class="max-w-3xl mx-auto text-center mb-12 md:mb-16">
-        <h2 class="text-3xl md:text-4xl font-bold mb-5" data-i18n="solutions.integration.title"></h2>
-        <p class="text-lg text-dark/70" data-i18n="solutions.integration.desc"></p>
-      </div>
+<footer class="site-footer">
 
-      <div class="grid md:grid-cols-3 gap-6">
-        <div class="border border-dark/10 rounded-2xl p-8 text-center hover:border-energo/30 transition-all duration-300">
-          <div class="w-16 h-16 rounded-full bg-energo/10 flex items-center justify-center mx-auto mb-6">
-            <i data-feather="link" class="w-7 h-7 text-energo"></i>
-          </div>
-          <h3 class="text-xl font-bold mb-3" data-i18n="solutions.integration.cards.0.title"></h3>
-          <p class="text-dark/70" data-i18n="solutions.integration.cards.0.desc"></p>
-        </div>
-
-        <div class="border border-dark/10 rounded-2xl p-8 text-center hover:border-energo/30 transition-all duration-300">
-          <div class="w-16 h-16 rounded-full bg-energo/10 flex items-center justify-center mx-auto mb-6">
-            <i data-feather="trending-up" class="w-7 h-7 text-energo"></i>
-          </div>
-          <h3 class="text-xl font-bold mb-3" data-i18n="solutions.integration.cards.1.title"></h3>
-          <p class="text-dark/70" data-i18n="solutions.integration.cards.1.desc"></p>
-        </div>
-
-        <div class="border border-dark/10 rounded-2xl p-8 text-center hover:border-energo/30 transition-all duration-300">
-          <div class="w-16 h-16 rounded-full bg-energo/10 flex items-center justify-center mx-auto mb-6">
-            <i data-feather="shield" class="w-7 h-7 text-energo"></i>
-          </div>
-          <h3 class="text-xl font-bold mb-3" data-i18n="solutions.integration.cards.2.title"></h3>
-          <p class="text-dark/70" data-i18n="solutions.integration.cards.2.desc"></p>
-        </div>
+  <div class="closing wrap">
+    <div>
+      <h2 data-en-text="closing.title" class="display">
+    Een project in gedachten?
+  </h2>
+      <p data-en-text="closing.body">
+    Vertel ons wat u wilt realiseren.
+  </p>
+    </div>
+    <a class="button button--ink" href="contact/index.html"><span data-en-text="closing.cta">
+    Bespreek uw project
+  </span><span class="arrow" aria-hidden="true">↗</span></a>
+  </div>
+  <div class="footer-base">
+    <div class="footer-inner wrap">
+      <a class="brand footer-brand" href="index.html"><img src="assets/revamp/energo-logo.webp" alt="Energo" width="608" height="177"></a>
+      <p><span data-en-text="foot.area">
+    Energietechniek in heel Nederland
+  </span></p>
+      <div class="footer-contacts">
+        <a href="tel:+31612345678">06 1234 5678</a>
+        <a href="mailto:info@energo.nl">info@energo.nl</a>
       </div>
     </div>
-  </section>
-
-  <!-- FINAL CTA -->
-  <section class="py-20 md:py-24 bg-dark text-white">
-    <div class="container mx-auto px-6">
-      <div class="grid lg:grid-cols-2 gap-12 items-center">
-        <div>
-          <h2 class="text-3xl md:text-4xl font-bold mb-6" data-i18n="solutions.final.title"></h2>
-          <p class="text-lg text-white/70 mb-8" data-i18n="solutions.final.desc"></p>
-
-          <div class="flex flex-col sm:flex-row gap-4">
-            <a href="./contact"
-               class="inline-flex items-center justify-center gap-2 px-8 py-4 bg-energo hover:bg-energo/90 text-white font-semibold rounded-lg transition-all duration-300">
-              <span data-i18n="solutions.final.cta"></span>
-              <i data-feather="arrow-right" class="w-5 h-5"></i>
-            </a>
-
-            <a href="tel:+31612345678"
-               class="inline-flex items-center justify-center gap-2 px-8 py-4 border border-white/30 hover:border-white text-white font-semibold rounded-lg transition-all duration-300">
-              <i data-feather="phone" class="w-5 h-5"></i>
-              <span data-i18n="solutions.final.call"></span>
-            </a>
-          </div>
-        </div>
-
-        <div class="lg:pl-12">
-          <div class="border-l-2 border-energo pl-8 space-y-6">
-            <div>
-              <p class="text-sm text-white/50 uppercase tracking-wider mb-1" data-i18n="solutions.final.facts.0.k"></p>
-              <p class="text-xl font-semibold" data-i18n="solutions.final.facts.0.v"></p>
-            </div>
-            <div>
-              <p class="text-sm text-white/50 uppercase tracking-wider mb-1" data-i18n="solutions.final.facts.1.k"></p>
-              <p class="text-xl font-semibold" data-i18n="solutions.final.facts.1.v"></p>
-            </div>
-            <div>
-              <p class="text-sm text-white/50 uppercase tracking-wider mb-1" data-i18n="solutions.final.facts.2.k"></p>
-              <p class="text-xl font-semibold" data-i18n="solutions.final.facts.2.v"></p>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <custom-footer></custom-footer>
-
-  <script src="./i18n.js"></script>
-  <script src="./components/topbar.js"></script>
-  <script src="./components/navbar.js"></script>
-  <script src="./components/footer.js"></script>
-  <script src="./script.js"></script>
-
-  <script>
-    (async () => {
-      const saved = localStorage.getItem("lang");
-      await window.i18n.load(saved || "nl");
-      window.i18n.apply(document);
-      feather.replace();
-    })();
-  </script>
-
+  </div>
+</footer>
 </body>
 </html>

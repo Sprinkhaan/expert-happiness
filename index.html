@@ -1,76 +1,213 @@
-<!DOCTYPE html>
-<html lang="nl" class="scroll-smooth">
+<!doctype html>
+<html lang="nl">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Energo | Slimme energie-oplossingen</title>
-  <link rel="stylesheet" href="style.css" />
-  <script src="https://cdn.tailwindcss.com"></script>
-  <script src="https://unpkg.com/feather-icons"></script>
-  <script>
-    tailwind.config = {
-      theme: {
-        extend: {
-          colors: { energo: "#0066FF", dark: "#0D0D0D", light: "#F8FAFC" },
-          fontFamily: { sans: ["Manrope", "sans-serif"] }
-        }
-      }
-    }
-  </script>
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <title data-en-text="title.home">Energo | Energie die werkt</title>
+  <meta name="description" content="Energo ontwerpt en installeert laadpunten, batterijopslag en zonnepanelen voor woningen en bedrijven in Nederland." data-en-content="description.home">
+  <meta name="theme-color" content="#111a17">
+  <link rel="icon" href="assets/revamp/energo-icon.png" type="image/png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=DM+Sans:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="style.css">
+  <script src="i18n.js" defer></script>
+  <script src="script.js" defer></script>
 </head>
+<body class="page-home">
 
-<body class="bg-light text-dark font-sans antialiased overflow-x-hidden">
-  <custom-topbar></custom-topbar>
-  <custom-navbar></custom-navbar>
+<a class="skip" href="#main"><span data-en-text="skip">
+    Naar inhoud
+  </span></a>
+<header class="site-header">
+  <div class="topline">
+    <a class="brand" href="index.html" aria-current="page"><img src="assets/revamp/energo-logo.webp" alt="Energo" width="608" height="177"></a>
+    <nav class="navigation" aria-label="Hoofdnavigatie" data-en-aria-label="nav.main">
+      <a href="solutions/index.html"><span data-en-text="nav.solutions">
+    Oplossingen
+  </span></a><a href="projects/index.html"><span data-en-text="nav.projects">
+    Projecten
+  </span></a><a href="contact/index.html"><span data-en-text="nav.contact">
+    Contact
+  </span></a>
+    </nav>
+    <div class="topline-actions">
+      <div class="languages" role="group" aria-label="Taal" data-en-aria-label="nav.language" hidden>
+        <button type="button" lang="nl" data-language="nl" aria-pressed="true" aria-label="Nederlands">NL</button>
+        <button type="button" lang="en" data-language="en" aria-pressed="false" aria-label="English">EN</button>
+      </div>
+      <a class="button button--ink" href="contact/index.html"><span data-en-text="nav.quote">
+    Offerte aanvragen
+  </span><span class="arrow" aria-hidden="true">↗</span></a>
+    </div>
+  </div>
+</header>
 
-  <hero-section></hero-section>
-  <trust-section></trust-section>
-  <solutions-section></solutions-section>
-  <usp-section></usp-section>
-  <process-section></process-section>
-  <sectors-section></sectors-section>
-  <projects-section limit="3"></projects-section>
-  <faq-section></faq-section>
-  <partners-section></partners-section>
-  <contact-section></contact-section>
-  <certificates-section></certificates-section>
+<main id="main">
+  <section class="hero">
+    <img class="hero-photo" src="assets/revamp/overig-16.webp" alt="Installateurs monteren zonnepanelen op een pannendak" data-en-alt="alt.overig-16" fetchpriority="high">
+    <div class="hero-main wrap">
+      <p data-en-text="home.kicker" class="eyebrow hero-label">
+    Energietechniek voor thuis en op het werk
+  </p>
+      <h1 class="display"><span data-en-text="home.head.first">
+    Energie
+  </span><br><em data-en-text="home.head.second">
+    die werkt.
+  </em></h1>
+      <p data-en-text="home.intro" class="hero-intro">
+    Laadpunten, batterijen en zonnepanelen. Door Energo ontworpen, aangesloten en in bedrijf gesteld.
+  </p>
+      <a class="button button--lime" href="contact/index.html"><span data-en-text="closing.cta">
+    Bespreek uw project
+  </span><span class="arrow" aria-hidden="true">↗</span></a>
+    </div>
+    <a class="hero-caption" href="projects/index.html#zonnepanelen"><span class="caption-dot" aria-hidden="true"></span><span data-en-text="home.photo">
+    Montage op het dak
+  </span><span class="arrow" aria-hidden="true">↗</span></a>
+  </section>
+  <nav class="service-rail" aria-label="Oplossingen" data-en-aria-label="nav.solutions">
+    <div class="wrap rail-inner">
+  <a href="solutions/index.html#laadinfrastructuur"><span data-en-text="service.laadinfrastructuur.link">
+    Laden
+  </span><span class="arrow" aria-hidden="true">↗</span></a>
+  <a href="solutions/index.html#batterijopslag"><span data-en-text="service.batterijopslag.link">
+    Opslaan
+  </span><span class="arrow" aria-hidden="true">↗</span></a>
+  <a href="solutions/index.html#zonne-energie"><span data-en-text="service.zonne-energie.link">
+    Opwekken
+  </span><span class="arrow" aria-hidden="true">↗</span></a></div>
+  </nav>
 
-  <custom-footer></custom-footer>
-  <project-gallery></project-gallery>
+  <section class="work wrap" id="projecten">
+    <div class="section-top">
+      <div>
+        <p data-en-text="work.kicker" class="eyebrow">
+    Uitgevoerd werk
+  </p>
+        <h2 data-en-text="work.title" class="display">
+    Energo in de praktijk.
+  </h2>
+      </div>
+      <a class="button button--line" href="projects/index.html"><span data-en-text="work.all">
+    Bekijk alle projecten
+  </span><span class="arrow" aria-hidden="true">↗</span></a>
+    </div>
+    <div class="work-grid">
+      <a class="work-card work-card--main" href="projects/index.html#verdeelinrichting">
+        <img src="assets/revamp/project-1-cover.webp" alt="Open verdeelkast naast een rij buitenkasten" data-en-alt="alt.project-1-cover" loading="lazy" decoding="async">
+        <span class="work-caption"><strong data-en-text="work.switchgear">
+    Verdeelinrichting
+  </strong><span class="arrow" aria-hidden="true">↗</span></span>
+      </a>
+      <a class="work-card work-card--solar" href="projects/index.html#zonnepanelen">
+        <img src="assets/revamp/overig-20.webp" alt="Zonnepanelen op een plat dak" data-en-alt="alt.overig-20" loading="lazy" decoding="async">
+        <span class="work-caption"><strong data-en-text="service.zonne-energie.name">
+    Zonnepanelen
+  </strong><span class="arrow" aria-hidden="true">↗</span></span>
+      </a>
+      <a class="work-card work-card--charge" href="projects/index.html#laadpunten">
+        <img src="assets/revamp/overig-12.webp" alt="Wandlaadpunt met groene lichtring op een bakstenen gevel" data-en-alt="alt.overig-12" loading="lazy" decoding="async">
+        <span class="work-caption"><strong data-en-text="work.charge">
+    Laadpunten
+  </strong><span class="arrow" aria-hidden="true">↗</span></span>
+      </a>
+    </div>
+  </section>
 
-  <!-- i18n must load before components render -->
-  <script src="i18n.js"></script>
+  <section class="expertise" id="oplossingen">
+    <div class="wrap expertise-inner">
+      <div class="expertise-intro">
+        <p data-en-text="expertise.kicker" class="eyebrow">
+    Onze oplossingen
+  </p>
+        <h2 class="display"><span data-en-text="expertise.first">
+    Van plan
+  </span><br><em data-en-text="expertise.second">
+    tot stroom.
+  </em></h2>
+        <p data-en-text="expertise.body">
+    Eén team voor de schouw, het ontwerp en de installatie.
+  </p>
+      </div>
+      <div class="service-list">
+    <a class="service-row" href="solutions/index.html#laadinfrastructuur">
+      <strong data-en-text="service.laadinfrastructuur.name">
+    Laadinfrastructuur
+  </strong>
+      <span data-en-text="service.laadinfrastructuur.short">
+    Van laadpunt thuis tot laadplein voor uw wagenpark.
+  </span>
+      <span class="arrow" aria-hidden="true">↗</span>
+    </a>
+    <a class="service-row" href="solutions/index.html#batterijopslag">
+      <strong data-en-text="service.batterijopslag.name">
+    Batterijopslag
+  </strong>
+      <span data-en-text="service.batterijopslag.short">
+    Bewaar uw stroom en vang verbruikspieken op.
+  </span>
+      <span class="arrow" aria-hidden="true">↗</span>
+    </a>
+    <a class="service-row" href="solutions/index.html#zonne-energie">
+      <strong data-en-text="service.zonne-energie.name">
+    Zonnepanelen
+  </strong>
+      <span data-en-text="service.zonne-energie.short">
+    Maak van uw dak een eigen stroombron.
+  </span>
+      <span class="arrow" aria-hidden="true">↗</span>
+    </a>
+    <a class="service-row" href="solutions/index.html#engineering">
+      <strong data-en-text="service.engineering.name">
+    Engineering
+  </strong>
+      <span data-en-text="service.engineering.short">
+    Technisch ontwerp dat past bij uw aansluiting.
+  </span>
+      <span class="arrow" aria-hidden="true">↗</span>
+    </a>
+    <a class="service-row" href="solutions/index.html#schouwen">
+      <strong data-en-text="service.schouwen.name">
+    Technische schouw
+  </strong>
+      <span data-en-text="service.schouwen.short">
+    We bekijken wat er op uw locatie mogelijk is.
+  </span>
+      <span class="arrow" aria-hidden="true">↗</span>
+    </a></div>
+    </div>
+  </section>
+</main>
 
-  <!-- components -->
-  <script src="components/topbar.js"></script>
-  <script src="components/navbar.js"></script>
-  <script src="components/footer.js"></script>
-  <script src="components/project-gallery.js"></script>
+<footer class="site-footer">
 
-  <!-- sections -->
-  <script src="sections/hero.js"></script>
-  <script src="sections/trust.js"></script>
-  <script src="sections/solutions.js"></script>
-  <script src="sections/usp.js"></script>
-  <script src="sections/process.js"></script>
-  <script src="sections/sectors.js"></script>
-  <script src="sections/projects.js"></script>
-  <script src="sections/faq.js"></script>
-  <script src="sections/partners.js"></script>
-  <script src="sections/contact.js"></script>
-  <script src="sections/certificates.js"></script>
-
-  <script src="script.js"></script>
-
-  <script>
-  (async () => {
-    const saved = localStorage.getItem("lang");
-    await window.i18n.load(saved || "nl");
-    feather.replace();
-  })();
-</script>
+  <div class="closing wrap">
+    <div>
+      <h2 data-en-text="closing.title" class="display">
+    Een project in gedachten?
+  </h2>
+      <p data-en-text="closing.body">
+    Vertel ons wat u wilt realiseren.
+  </p>
+    </div>
+    <a class="button button--ink" href="contact/index.html"><span data-en-text="closing.cta">
+    Bespreek uw project
+  </span><span class="arrow" aria-hidden="true">↗</span></a>
+  </div>
+  <div class="footer-base">
+    <div class="footer-inner wrap">
+      <a class="brand footer-brand" href="index.html"><img src="assets/revamp/energo-logo.webp" alt="Energo" width="608" height="177"></a>
+      <p><span data-en-text="foot.area">
+    Energietechniek in heel Nederland
+  </span></p>
+      <div class="footer-contacts">
+        <a href="tel:+31612345678">06 1234 5678</a>
+        <a href="mailto:info@energo.nl">info@energo.nl</a>
+      </div>
+    </div>
+  </div>
+</footer>
 </body>
 </html>

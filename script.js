@@ -1,58 +1,57 @@
-// script.js
+(() => {
+  const dialog = document.querySelector('.lightbox');
+  if (!dialog || typeof dialog.showModal !== 'function') return;
 
-// Scroll Reveal (optioneel)
-function scrollReveal() {
-  document.querySelectorAll(".reveal").forEach((el) => {
-    const windowHeight = window.innerHeight;
-    const elementTop = el.getBoundingClientRect().top;
-    const elementVisible = 150;
+  const image = dialog.querySelector('.lightbox-stage img');
+  const caption = dialog.querySelector('.lightbox-caption');
+  const count = dialog.querySelector('.lightbox-count');
+  let photos = [];
+  let index = 0;
+  let opener;
 
-    if (elementTop < windowHeight - elementVisible) el.classList.add("active");
-    else el.classList.remove("active");
+  function updateCaption() {
+    const label = photos[index].querySelector('img').alt;
+    image.alt = label;
+    caption.textContent = label;
+    count.textContent = `${index + 1} / ${photos.length}`;
+  }
+
+  function showPhoto(position) {
+    index = (position + photos.length) % photos.length;
+    image.src = photos[index].href;
+    updateCaption();
+  }
+
+  document.querySelectorAll('.gallery-grid').forEach((grid) => {
+    const galleryPhotos = Array.from(grid.querySelectorAll('[data-photo]'));
+    galleryPhotos.forEach((photo, position) => {
+      photo.addEventListener('click', (event) => {
+        if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+        event.preventDefault();
+        photos = galleryPhotos;
+        opener = photo;
+        showPhoto(position);
+        dialog.showModal();
+      });
+    });
   });
-}
 
-window.addEventListener("load", scrollReveal);
-window.addEventListener("scroll", scrollReveal);
-
-// Contact form submit (tekst via i18n)
-document.addEventListener("submit", (e) => {
-  const form = e.target;
-  if (!form || form.id !== "contactForm") return;
-
-  e.preventDefault();
-
-  const name = document.getElementById("name")?.value?.trim();
-  const email = document.getElementById("email")?.value?.trim();
-  const message = document.getElementById("message")?.value?.trim();
-  const phone = document.getElementById("phone")?.value?.trim() || "";
-
-  if (!name || !email || !message) {
-    alert(window.i18n.t("home.contact.validation"));
-    return;
-  }
-
-  console.log("Form submitted:", { name, email, phone, message });
-  alert(window.i18n.t("home.contact.success"));
-  form.reset();
-});
-
-// Gallery close on outside click + escape
-document.addEventListener("click", (e) => {
-  const gallery = document.querySelector("project-gallery");
-  if (!gallery || gallery.style.display !== "flex") return;
-
-  const path = e.composedPath ? e.composedPath() : [];
-  const clickedInsideGallery = path.includes(gallery);
-
-  if (!clickedInsideGallery) return;
-
-  if (path[0] === gallery) {
-    gallery.hide();
-  }
-});
-
-document.addEventListener("keydown", (e) => {
-  const gallery = document.querySelector("project-gallery");
-  if (gallery && gallery.style.display === "flex" && e.key === "Escape") gallery.hide();
-});
+  dialog.querySelectorAll('[data-step]').forEach((button) => {
+    button.addEventListener('click', () => showPhoto(index + Number(button.dataset.step)));
+  });
+  dialog.addEventListener('keydown', (event) => {
+    if (event.key !== 'ArrowLeft' && event.key !== 'ArrowRight') return;
+    event.preventDefault();
+    showPhoto(index + (event.key === 'ArrowLeft' ? -1 : 1));
+  });
+  dialog.addEventListener('click', (event) => {
+    if (event.target === dialog) dialog.close();
+  });
+  dialog.addEventListener('close', () => {
+    image.removeAttribute('src');
+    opener?.focus();
+  });
+  document.addEventListener('site:languagechange', () => {
+    if (dialog.open) updateCaption();
+  });
+})();
