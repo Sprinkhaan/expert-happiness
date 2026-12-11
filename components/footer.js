@@ -63,7 +63,7 @@ class CustomFooter extends HTMLElement {
                 </div>
                 <div class="flex gap-3">
                   <i data-feather="mail" class="w-5 h-5 mt-0.5"></i>
-                  <div>info@energo.nl</div>
+                  <div>info@energobv.com</div>
                 </div>
               </div>
             </div>

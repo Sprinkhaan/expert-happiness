@@ -150,7 +150,7 @@
     "alt.overig-15": "Solar panels on a tiled roof under a blue sky",
     "contact.photo": "Residential solar installation",
     "title.contact": "Energo | Contact",
-    "description.contact": "Discuss your energy project or request a quote. Call 06 1234 5678 or email info@energo.nl."
+    "description.contact": "Discuss your energy project or request a quote. Call 06 1234 5678 or email info@energobv.com."
   };
   const fields = ['text', 'alt', 'aria-label', 'content'];
   const elements = fields.flatMap((field) =>
@@ -179,7 +179,7 @@
     }
     if (contactEmail) {
       const subject = language === 'en' ? 'Energo - Project enquiry' : 'Energo - Projectaanvraag';
-      contactEmail.href = `mailto:info@energo.nl?subject=${encodeURIComponent(subject)}`;
+      contactEmail.href = `mailto:info@energobv.com?subject=${encodeURIComponent(subject)}`;
     }
     document.dispatchEvent(new Event('site:languagechange'));
   }

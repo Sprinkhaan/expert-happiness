@@ -13,9 +13,9 @@ class CustomTopbar extends HTMLElement {
               <i data-feather="phone" class="w-4 h-4"></i>
               <span>0612345678</span>
             </a>
-            <a href="mailto:info@energo.nl" class="flex items-center gap-2 hover:text-energo transition-colors">
+            <a href="mailto:info@energobv.com" class="flex items-center gap-2 hover:text-energo transition-colors">
               <i data-feather="mail" class="w-4 h-4"></i>
-              <span>info@energo.nl</span>
+              <span>info@energobv.com</span>
             </a>
           </div>
 
